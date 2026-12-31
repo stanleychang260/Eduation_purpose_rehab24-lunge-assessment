@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+build/
+*.zip
+*.part
+*.npy
+Segmentation.csv
+Ex5/
+*.log
